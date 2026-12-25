@@ -6,7 +6,7 @@
     <link rel="apple-touch-icon" href="/apple-touch-icon.png">
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-    <meta name="description" content="Explore the NeoX NFT collections, including NeoX Colorful Shan Shui, Cosmic Visions, Genesis Series, Van Gogh Visions, and Abstract Realms." />
+    <meta name="description" content="Explore the NeoX NFT collections, including NeoX Colorful Shan Shui, Cosmic Visions, Genesis Series, Van Gogh Visions, Abstract Realms, and Ru Zhang Calligraphy." />
     <title>NFT Collections - NeoX</title>
     <link rel="canonical" href="https://neoxcoin.io/nft-projects.html" />
     <link rel="alternate" href="https://neoxcoin.io/nft-projects.html" hreflang="en" />
@@ -103,19 +103,9 @@
             -webkit-background-clip: text; -webkit-text-fill-color: transparent; 
         }
 
-        /* --- Main Container --- */
-        .container {
-          max-width: 1200px;
-          margin: 0 auto;
-          padding: 40px 20px 50px 20px; /* 將第一個數值 140px 改做 40px */
-          display: flex;
-          flex-direction: column;
-          align-items: center;
-        }
-
         /* --- Hero Section --- */
         .hero {
-            margin-top: 20px; /* 將 130px 改做 20px */
+            margin-top: 20px;
             margin-bottom: 50px;
             padding: 0 20px;
         }
@@ -128,11 +118,10 @@
             background-size: 400% 100%;
             animation: neonFlow 6s linear infinite;
             -webkit-background-clip: text;
-            -webkit-text-fill-color: transparent; /* 👈 補番呢行，字體就會即刻變透明兼識得郁！ */
+            -webkit-text-fill-color: transparent;
         }
 
-           /* 🚀 3. 定義動畫：由左至右移動背景位置 */
-           @keyframes neonFlow {
+        @keyframes neonFlow {
            0% { background-position: 0% 50%; }
            100% { background-position: 400% 50%; }
         }
@@ -147,7 +136,10 @@
         .container {
             max-width: 880px;
             margin: 0 auto;
-            padding: 0 20px;
+            padding: 0 20px 50px 20px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
         }
 
         /* --- NFT 卡片 RWD 布局 --- */
@@ -197,7 +189,7 @@
             margin: 12px 0;
         }
 
-        /* --- 影片與圖片樣式（完整保留動畫屬性） --- */
+        /* --- 影片與圖片樣式 --- */
         .nft-series video, 
         .nft-series img {
             width: 100%;
@@ -242,11 +234,6 @@
             transform: translateY(-3px);
         }
 
-        /* Market Links */
-        .market-link { margin-top: 15px; font-size: 13px; color: var(--text-muted); }
-        .market-link a { margin: 0 5px; }
-        .market-link a:hover { color: var(--primary); }
-
         /* --- 5. Footer --- */
         footer {
           width: 100%;
@@ -256,31 +243,21 @@
           background: rgba(0,0,0,0.1);
         }
 
-        /* --- 底部主頁同款 Social Media 與 Footer --- */
         .social-icons { margin-bottom: 25px; }
         .social-icons img {
-            /* 1. 將本來的 22px 稍微縮小一點點（例如 18px），配合 padding 後總體大小就跟原本一樣了 */
             width: 18px;
             height: 18px; 
             margin: 0 15px;
-    
-            /* 2. 核心：將 padding 縮細，圓框就會緊貼住 Logo，唔會好似大得滯 */
             padding: 4px; 
-    
-            /* 圓框設定保持 */
             background: rgba(255, 255, 255, 0.05); 
             border: 1px solid rgba(255, 255, 255, 0.15); 
             border-radius: 50%; 
-    
-            /* 之前你調校好的深灰色濾鏡 */
             filter: grayscale(100%) brightness(0.7); 
             opacity: 0.9; 
-    
             transition: all 0.2s ease;
             box-sizing: content-box; 
         }    
 
-        /* Hover 效果保持不變 */
         .social-icons img:hover {
             filter: grayscale(0%) brightness(1); 
             opacity: 1;
@@ -294,16 +271,14 @@
         .footer-links a:hover { color: var(--text-main); }
         .copyright { font-size: 12px; color: rgba(255,255,255,0.4); }
 
-        /* --- Responsive Viewport Adaptation --- */
         @media (max-width: 900px) {
           header { padding: 0 20px; }
           .nav-links { display: none; }
           .tagline { font-size: 40px; }
-          .ecosystem-grid { grid-template-columns: 1fr; gap: 15px; }
         }
-      </style>
-    </head>
-    <body>
+    </style>
+</head>
+<body>
 
     <header>
         <a href="index.html"><img class="nav-logo" src="XNXC.png" alt="NeoX Logo"></a>
@@ -317,17 +292,33 @@
         </div>
 
         <div class="header-right">
-          </div>
           <button class="btn-connect" id="connect-btn">Connect Wallet</button>
         </div>
     </header>
 
     <section class="hero">
         <h1 class="tagline">NeoX NFT Projects</h1>
-        <p class="subtagline">Timekeeper Edition, Van Gogh Visions, Abstract Realms & more</p>
+        <p class="subtagline">Timekeeper Edition, Van Gogh Visions, Abstract Realms, Ru Zhang Calligraphy & more</p>
     </section>
 
     <main class="container">
+
+        <!-- NeoX Ru Zhang Calligraphy (入賬墨韻與朱印) -->
+        <div class="nft-series">
+            <h3>NeoX Ru Zhang Calligraphy — 入賬 (Ink &amp; Seal Edition)</h3>
+            <div class="nft-content-row">
+                <div class="nft-media">
+                    <video autoplay muted loop playsinline controls>
+                        <source src="https://neoxcoin.io/Anchor_this_exact_Chinese_calligraphy_artwork_720p.mov" type="video/quicktime">
+                        Your browser does not support the video tag.
+                    </video>
+                </div>
+                <div class="nft-info">
+                    <p>An animated calligraphy study featuring <strong>入賬 (Ru Zhang)</strong> paired with a traditional vermilion seal stamp, brought to life with a progressive ink-reveal motion.</p>
+                    <p>Bridges Eastern brush heritage with NeoX digital collectibles and future NFC-linked art concepts.</p>
+                </div>
+            </div>
+        </div>
         
         <!-- NeoX Colorful Shan Shui -->
         <div class="nft-series">
@@ -416,7 +407,7 @@
                 </div>
             </div>
             
-            <hr style="border: 0; border-top: 1px solid var(--card-border); margin: 10px 0 20px 0;">
+            <hr style="border: 0; border-top: 1px solid var(--border); margin: 10px 0 20px 0;">
 
             <!-- 子項目 2 -->
             <div class="nft-content-row">
@@ -458,26 +449,23 @@
       const connectBtn = document.getElementById('connect-btn');
       let currentAccount = null;
 
-      // 統一更新介面的函數
       function updateUI(address) {
         if (address) {
           const shortAddress = address.substring(0, 6) + "..." + address.substring(address.length - 4);
           connectBtn.innerText = shortAddress;
           connectBtn.style.color = "#00ffcc";
           connectBtn.style.borderColor = "rgba(0, 255, 204, 0.6)";
-          localStorage.setItem('isWalletConnected', 'true'); // 記住已連線
+          localStorage.setItem('isWalletConnected', 'true');
         } else {
           connectBtn.innerText = "Connect Wallet";
           connectBtn.style.color = "#00ffcc";
           connectBtn.style.borderColor = "rgba(0, 255, 204, 0.3)";
-          localStorage.removeItem('isWalletConnected'); // 清除狀態
+          localStorage.removeItem('isWalletConnected');
         }
       }
 
-      // 初始化檢查（跨頁面同步的核心）
       async function initWallet() {
         if (typeof window.ethereum !== 'undefined') {
-          // 如果之前有連線過，自動嘗試讀取帳號
           if (localStorage.getItem('isWalletConnected') === 'true') {
             const accounts = await window.ethereum.request({ method: 'eth_accounts' });
             if (accounts.length > 0) {
@@ -486,7 +474,6 @@
             }
           }
 
-          // 監聽 MetaMask 帳號切換
           window.ethereum.on('accountsChanged', (accounts) => {
             if (accounts.length === 0) {
               currentAccount = null;
@@ -499,15 +486,12 @@
         }
       }
 
-      // 點擊按鈕邏輯
       connectBtn.addEventListener('click', async () => {
         if (typeof window.ethereum !== 'undefined') {
           if (currentAccount) {
-            // 如果已經連線，點擊改為斷開
             currentAccount = null;
             updateUI(null);
           } else {
-            // 請求連接
             try {
               const accounts = await window.ethereum.request({ method: 'eth_requestAccounts' });
               currentAccount = accounts[0];
@@ -525,5 +509,5 @@
       window.addEventListener('DOMContentLoaded', initWallet);
     </script>
 
-  </body>
-  </html>
+</body>
+</html>
