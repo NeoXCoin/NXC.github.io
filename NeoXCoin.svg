@@ -84,7 +84,7 @@
   <ellipse cx="206" cy="146" rx="120" ry="88" fill="url(#spec)" />
 
   <!-- ✅ 大 N：向上移 26px，並以底部為錨點向上拉高 22% -->
-  <g transform="translate(256, 214) scale(1.06, 1.12) translate(-256, -256)">
+  <g transform="translate(256, 232) scale(1.04, 1.34) translate(-256, -256)">
     <path d="M176 190 L224 190 L288 280 L288 190 L336 190 L336 330 L288 330 L224 240 L224 330 L176 330 Z"
           fill="url(#blueGrad)" filter="url(#softShadow)"/>
   </g>
