@@ -94,7 +94,7 @@
     <text x="240" y="397" font-size="66" opacity=".16" fill="#000">Neo</text>
     <text x="328" y="397" font-size="66" opacity=".16" fill="#000">X</text>
 
-    <text x="240" y="392" font-size="66" fill="url(#goldText)">NEO</text>
+    <text x="240" y="392" font-size="66" fill="url(#goldText)">Neo</text>
     <text x="328" y="392" font-size="66" fill="url(#blueGrad)">X</text>
   </g>
 </svg>
